@@ -7,6 +7,5 @@
             public void onClick(View v) {
                 Button btn = (Button)v;
                  btn.setText("こんにちは");
-                mPlayer.start();
             }
         });
