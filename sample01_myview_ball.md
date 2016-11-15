@@ -14,7 +14,6 @@
         canvas.drawColor(Color.argb(255, 80, 116, 62));
         Paint paint = new Paint();
         paint.setColor(Color.WHITE);
-//        canvas.drawCircle(100, 100, 100, paint);
         canvas.drawCircle(x, y, 100,  paint);
 
         // 境界処理
